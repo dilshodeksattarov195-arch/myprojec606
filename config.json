@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "tokenrecrypt",
+        "uuid": 3214224,
+        "checksum": "ii9zc"
+    },
+    "settings": {
+        "retries": 1,
+        "enabled": true,
+        "mode": "production"
+    }
+}
